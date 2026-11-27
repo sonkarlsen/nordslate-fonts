@@ -1,6 +1,6 @@
 /*!
  * Nordslate fonts: Schibsted Grotesk 400, 500 and 600 (Latin), embedded so nothing is loaded from the internet.
- * Font: Copyright 2023 The Schibsted Grotesk Project Authors, SIL Open Font License 1.1 (see OFL.txt).
+ * Font: Copyright 2023 The Schibsted Grotesk Project Authors, SIL Open Font License 1.1 (see licenses/OFL.txt).
  * Installed by the Home Assistant Marketplace as a dashboard resource. For the Settings pages too, also load it with frontend: extra_module_url.
  */
 (() => {

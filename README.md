@@ -2,6 +2,8 @@
 
 The font for the [Nordslate](https://github.com/sonkarlsen/Nordslate) Home Assistant theme: Schibsted Grotesk in regular (400), medium (500) and semibold (600), Latin characters including æ, ø and å.
 
+![Nordslate with the Schibsted Grotesk font](images/preview.png)
+
 The fonts are embedded in one JavaScript file. Home Assistant serves the file itself, so the font loads without internet and without contacting Google Fonts or any other server.
 
 ## Installation
@@ -38,4 +40,4 @@ primary-font-family: '"Schibsted Grotesk", system-ui, sans-serif'
 
 ## License
 
-Schibsted Grotesk is © 2023 The Schibsted Grotesk Project Authors, licensed under the SIL Open Font License 1.1 (see `OFL.txt`). The small loader around it is MIT licensed (see `LICENSE`).
+Schibsted Grotesk is © 2023 The Schibsted Grotesk Project Authors, licensed under the SIL Open Font License 1.1 (see `licenses/OFL.txt`). The small loader around it is MIT licensed (see `LICENSE`).
